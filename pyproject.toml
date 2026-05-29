@@ -1,0 +1,21 @@
+[project]
+name = "rag-projects"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "chromadb>=1.5.9",
+    "google-genai>=1.47.0",
+    "huggingface-hub>=1.8.0",
+    "langchain>=0.3.30",
+    "langchain-anthropic>=0.3.22",
+    "langchain-community>=0.3.31",
+    "langchain-core>=0.3.86",
+    "langchain-huggingface>=0.3.1",
+    "langchain-openai>=0.3.35",
+    "langchain-text-splitters>=0.3.11",
+    "langgraph>=0.6.11",
+    "pypdf>=6.12.2",
+    "python-dotenv>=1.2.1",
+]
